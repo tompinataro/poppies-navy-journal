@@ -140,7 +140,7 @@ function flowNumberedPageContinuations(entries) {
     const previous = entries[i - 1];
     const current = entries[i];
     if (!/^Page \d{2}$/.test(previous.label) || !/^Page \d{2}$/.test(current.label)) continue;
-    if (!current.transcript.length || looksLikeEntryStart(current.transcript[0])) continue;
+    if (!current.transcript.length || current.keepOpeningParagraph || looksLikeEntryStart(current.transcript[0])) continue;
     if (!previous.transcript.length) continue;
     const continuation = current.transcript.shift();
     const lastIndex = previous.transcript.length - 1;
@@ -186,6 +186,7 @@ function normalizeEntry(page) {
     caption: '',
     alt: `Handwritten diary ${page.label}`,
     transcript: pageTranscript(page),
+    keepOpeningParagraph: page.keepOpeningParagraph === true,
     notesHtml: pageNotesHtml(page)
   };
 }

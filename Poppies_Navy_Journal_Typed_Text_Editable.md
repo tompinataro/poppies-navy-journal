@@ -279,15 +279,13 @@ Thurs. Feb. 14 - At Port Hawaii
 
 Went on liberty again. I can't get enough of liberty to suit me. Boy these Hawaiians are nice. And pretty girls! A lot of Americans are too. I'll take either one. I can't wait to hit the states now.
 
-Fri. Feb. 15 - At Port Hawaii
+Sat. Feb. 16 - At Port Hawaii
 
 7:30 A.M.
 
 It's now Sat. morning. I couldn't write last night cause I was unexpectedly taken drunk. I'm sober now though & liberty starts at 9:00 A.M. this morning & I'm ready to go. I'm getting a tattoo today. I hope it's OK!
 
 # Page 39
-
-Sat. Feb. 16, 1946 - Hawaii
 
 I got paid today & I drew $110.00. It won't last long. I never spent so much money in my whole life so fast.
 

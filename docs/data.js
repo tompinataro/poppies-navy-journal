@@ -759,7 +759,7 @@ window.JOURNAL_PAGES = [
     "paragraphs": [
       "Thurs. Feb. 14 - At Port Hawaii",
       "Went on liberty again. I can't get enough of liberty to suit me. Boy these Hawaiians are nice. And pretty girls! A lot of Americans are too. I'll take either one. I can't wait to hit the states now.",
-      "Fri. Feb. 15 - At Port Hawaii",
+      "Sat. Feb. 16 - At Port Hawaii",
       "7:30 A.M.",
       "It's now Sat. morning. I couldn't write last night cause I was unexpectedly taken drunk. I'm sober now though & liberty starts at 9:00 A.M. this morning & I'm ready to go. I'm getting a tattoo today. I hope it's OK!"
     ],
@@ -774,8 +774,8 @@ window.JOURNAL_PAGES = [
     "num": 39,
     "label": "Page 39",
     "image": "assets/pages_shadow_midpoint/page_39.jpg",
+    "keepOpeningParagraph": true,
     "paragraphs": [
-      "Sat. Feb. 16, 1946 - Hawaii",
       "I got paid today & I drew $110.00. It won't last long. I never spent so much money in my whole life so fast.",
       "Sun. Feb. 17 - Honolulu",
       "Stayed aboard ship today to rest up a bit cause I'm going on liberty tomorrow. I borrowed $50.00 from my buddy.",
